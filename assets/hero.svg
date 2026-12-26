@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="316" viewBox="0 0 880 316" role="img" aria-label="Jigyanshu Thakur - Intel Alder Lake Hackintosh hardware schematic">
+  <style>
+    .mono { font-family: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Base graphite surface -->
+  <rect x="0.5" y="0.5" width="879" height="315" rx="14" fill="#141415" stroke="#ededed" stroke-opacity="0.08"/>
+
+  <!-- Subtle top-left corner index mark (signature detail) -->
+  <text x="32" y="34" class="mono" font-size="11" fill="#85858b" letter-spacing="0.04em">REV 2026.12 · X1504ZA</text>
+  <circle cx="848" cy="30" r="3" fill="#4cc38a"/>
+  <text x="838" y="34" text-anchor="end" class="mono" font-size="10.5" fill="#85858b">Tahoe 26.7.4</text>
+
+  <!-- Hairline separator under top meta bar -->
+  <line x1="32" y1="50" x2="848" y2="50" stroke="#ededed" stroke-opacity="0.06"/>
+
+  <!-- LEFT COLUMN: Calm open space + editorial typography -->
+  <text x="32" y="128" class="sans" font-size="40" font-weight="500" letter-spacing="-0.025em" fill="#ededed">Jigyanshu Thakur</text>
+  <text x="32" y="154" class="mono" font-size="13" fill="#a1a1a6">jigyanshu-codes · India</text>
+
+  <text x="32" y="198" class="sans" font-size="15" fill="#a1a1a6">Alder Lake Hackintosh engineering, macOS driver</text>
+  <text x="32" y="220" class="sans" font-size="15" fill="#a1a1a6">testing, and MediaTek MT7902 wireless work.</text>
+
+  <!-- Bottom-left hairline spec strip -->
+  <line x1="32" y1="256" x2="432" y2="256" stroke="#ededed" stroke-opacity="0.08"/>
+
+  <text x="32" y="276" class="mono" font-size="10" fill="#85858b">Platform</text>
+  <text x="32" y="292" class="mono" font-size="11.5" fill="#ededed">i5-1235U</text>
+
+  <line x1="146" y1="264" x2="146" y2="294" stroke="#ededed" stroke-opacity="0.08"/>
+  <text x="162" y="276" class="mono" font-size="10" fill="#85858b">Graphics</text>
+  <text x="162" y="292" class="mono" font-size="11.5" fill="#d49a6a">8086:46A8</text>
+
+  <line x1="292" y1="264" x2="292" y2="294" stroke="#ededed" stroke-opacity="0.08"/>
+  <text x="308" y="276" class="mono" font-size="10" fill="#85858b">Wireless</text>
+  <text x="308" y="292" class="mono" font-size="11.5" fill="#ededed">14C3:7902</text>
+
+  <!-- Vertical divider between editorial copy and CAD die schematic -->
+  <line x1="464" y1="68" x2="464" y2="296" stroke="#ededed" stroke-opacity="0.06"/>
+
+  <!-- RIGHT COLUMN: Authentic CAD floorplan of Intel Alder Lake-U (i5-1235U, 2P + 8E + Iris Xe 80 EU) -->
+  <g transform="translate(494, 72)">
+    <!-- Schematic caption -->
+    <text x="0" y="10" class="mono" font-size="10" fill="#85858b">Die floorplan · Alder Lake-U (15 W / 28 W cTDP)</text>
+
+    <!-- Outer package substrate -->
+    <rect x="0" y="22" width="354" height="186" rx="8" fill="#19191b" stroke="#ededed" stroke-opacity="0.14"/>
+
+    <!-- Top dimension ticks (machined hairline feel) -->
+    <line x1="16" y1="34" x2="338" y2="34" stroke="#ededed" stroke-opacity="0.07"/>
+    <circle cx="16" cy="34" r="1.5" fill="#85858b"/>
+    <circle cx="338" cy="34" r="1.5" fill="#85858b"/>
+    <text x="177" y="45" text-anchor="middle" class="mono" font-size="9" fill="#85858b">10 cores · 2P + 8E · Intel 7</text>
+
+    <!-- Memory controller & I/O rail (left thin strip) -->
+    <rect x="16" y="56" width="28" height="134" rx="4" fill="#141415" stroke="#ededed" stroke-opacity="0.12"/>
+    <text x="30" y="123" text-anchor="middle" class="mono" font-size="8.5" fill="#85858b" transform="rotate(-90 30 123)">DDR4-3200 · 20 GB</text>
+
+    <!-- P-Cores (2 Golden Cove cores, top-middle) -->
+    <rect x="52" y="56" width="66" height="58" rx="4" fill="#232325" stroke="#ededed" stroke-opacity="0.18"/>
+    <text x="85" y="81" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#ededed">P0</text>
+    <text x="85" y="96" text-anchor="middle" class="mono" font-size="8.5" fill="#85858b">Golden Cove</text>
+
+    <rect x="124" y="56" width="66" height="58" rx="4" fill="#232325" stroke="#ededed" stroke-opacity="0.18"/>
+    <text x="157" y="81" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#ededed">P1</text>
+    <text x="157" y="96" text-anchor="middle" class="mono" font-size="8.5" fill="#85858b">Golden Cove</text>
+
+    <!-- Shared L3 Cache bar -->
+    <rect x="52" y="120" width="138" height="16" rx="3" fill="#141415" stroke="#ededed" stroke-opacity="0.10"/>
+    <text x="121" y="131" text-anchor="middle" class="mono" font-size="8.5" fill="#85858b">12 MB shared L3 cache</text>
+
+    <!-- E-Core Clusters (2 × 4 Gracemont cores) -->
+    <g transform="translate(52,142)">
+      <!-- Cluster 0 -->
+      <rect x="0" y="0" width="31" height="22" rx="3" fill="#141415" stroke="#ededed" stroke-opacity="0.14"/>
+      <text x="15.5" y="14" text-anchor="middle" class="mono" font-size="8.5" fill="#a1a1a6">E0</text>
+      <rect x="35" y="0" width="31" height="22" rx="3" fill="#141415" stroke="#ededed" stroke-opacity="0.14"/>
+      <text x="50.5" y="14" text-anchor="middle" class="mono" font-size="8.5" fill="#a1a1a6">E1</text>
+      <rect x="0" y="26" width="31" height="22" rx="3" fill="#141415" stroke="#ededed" stroke-opacity="0.14"/>
+      <text x="15.5" y="40" text-anchor="middle" class="mono" font-size="8.5" fill="#a1a1a6">E2</text>
+      <rect x="35" y="26" width="31" height="22" rx="3" fill="#141415" stroke="#ededed" stroke-opacity="0.14"/>
+      <text x="50.5" y="40" text-anchor="middle" class="mono" font-size="8.5" fill="#a1a1a6">E3</text>
+      <!-- Cluster 1 -->
+      <rect x="72" y="0" width="31" height="22" rx="3" fill="#141415" stroke="#ededed" stroke-opacity="0.14"/>
+      <text x="87.5" y="14" text-anchor="middle" class="mono" font-size="8.5" fill="#a1a1a6">E4</text>
+      <rect x="107" y="0" width="31" height="22" rx="3" fill="#141415" stroke="#ededed" stroke-opacity="0.14"/>
+      <text x="122.5" y="14" text-anchor="middle" class="mono" font-size="8.5" fill="#a1a1a6">E5</text>
+      <rect x="72" y="26" width="31" height="22" rx="3" fill="#141415" stroke="#ededed" stroke-opacity="0.14"/>
+      <text x="87.5" y="40" text-anchor="middle" class="mono" font-size="8.5" fill="#a1a1a6">E6</text>
+      <rect x="107" y="26" width="31" height="22" rx="3" fill="#141415" stroke="#ededed" stroke-opacity="0.14"/>
+      <text x="122.5" y="40" text-anchor="middle" class="mono" font-size="8.5" fill="#a1a1a6">E7</text>
+    </g>
+
+    <!-- THE ONE BRIGHT MOMENT: Iris Xe 80 EU GT2 block (copper accent!) -->
+    <rect x="198" y="56" width="140" height="106" rx="5" fill="#1f1914" stroke="#d49a6a" stroke-width="1.2"/>
+    <!-- Subtle internal EU grid (8x5 = 40 dual-EUs -> 80 EUs total) -->
+    <g fill="#d49a6a" fill-opacity="0.18">
+      <rect x="210" y="68" width="11" height="7" rx="1"/><rect x="225" y="68" width="11" height="7" rx="1"/>
+      <rect x="240" y="68" width="11" height="7" rx="1"/><rect x="255" y="68" width="11" height="7" rx="1"/>
+      <rect x="270" y="68" width="11" height="7" rx="1"/><rect x="285" y="68" width="11" height="7" rx="1"/>
+      <rect x="300" y="68" width="11" height="7" rx="1"/><rect x="315" y="68" width="11" height="7" rx="1"/>
+
+      <rect x="210" y="79" width="11" height="7" rx="1"/><rect x="225" y="79" width="11" height="7" rx="1"/>
+      <rect x="240" y="79" width="11" height="7" rx="1"/><rect x="255" y="79" width="11" height="7" rx="1"/>
+      <rect x="270" y="79" width="11" height="7" rx="1"/><rect x="285" y="79" width="11" height="7" rx="1"/>
+      <rect x="300" y="79" width="11" height="7" rx="1"/><rect x="315" y="79" width="11" height="7" rx="1"/>
+    </g>
+    <text x="268" y="112" text-anchor="middle" class="sans" font-size="14" font-weight="500" fill="#ededed">Iris Xe 80 EU</text>
+    <text x="268" y="129" text-anchor="middle" class="mono" font-size="10.5" fill="#d49a6a">Metal 4 · 15360 MB</text>
+    <text x="268" y="147" text-anchor="middle" class="mono" font-size="9.5" fill="#a1a1a6">XeGfx v0.3.0 · 1200 MHz</text>
+
+    <!-- Display + Media engine block -->
+    <rect x="198" y="168" width="140" height="22" rx="3" fill="#141415" stroke="#ededed" stroke-opacity="0.12"/>
+    <text x="268" y="182" text-anchor="middle" class="mono" font-size="8.5" fill="#85858b">Media · AV1 / HEVC / H.264</text>
+
+    <!-- Bottom schematic label -->
+    <text x="0" y="224" class="mono" font-size="9.5" fill="#85858b">hw.logicalcpu: 10 · hc_mode: 4 · AMFI ON (AMFIAnchor 0.1.2)</text>
+  </g>
+</svg>

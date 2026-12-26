@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="264" viewBox="0 0 880 264" role="img" aria-label="Iris Xe mtlbench latency comparison on ASUS X1504ZA">
+  <style>
+    .mono { font-family: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Base surface (matches GitHub dark graphite, quiet hairline) -->
+  <rect x="0.5" y="0.5" width="879" height="263" rx="12" fill="#141415" stroke="#ededed" stroke-opacity="0.08"/>
+
+  <!-- Header -->
+  <text x="28" y="36" class="sans" font-size="14" font-weight="500" fill="#ededed">Iris Xe metal latency</text>
+  <text x="28" y="54" class="mono" font-size="11.5" fill="#85858b">mtlbench avg ms · lower is better · i5-1235U · 8086:46A8</text>
+
+  <!-- Legend (right-aligned) -->
+  <rect x="616" y="31" width="10" height="10" rx="2" fill="#46464a"/>
+  <text x="632" y="40" class="mono" font-size="11" fill="#a1a1a6">Early XeGfx</text>
+  <rect x="726" y="31" width="10" height="10" rx="2" fill="#d49a6a"/>
+  <text x="742" y="40" class="mono" font-size="11" fill="#ededed">v0.3.0 + xe-live</text>
+
+  <!-- Divider -->
+  <line x1="28" y1="70" x2="852" y2="70" stroke="#ededed" stroke-opacity="0.08"/>
+
+  <!-- Subtle vertical scale gridlines (0, 3, 6, 9, 12 ms -> width 520px from x=188 to x=708) -->
+  <!-- Scale: 1 ms = 43.333 px -->
+  <g stroke="#ededed" stroke-opacity="0.05" stroke-width="1">
+    <line x1="188" y1="86" x2="188" y2="216"/>
+    <line x1="318" y1="86" x2="318" y2="216"/>
+    <line x1="448" y1="86" x2="448" y2="216"/>
+    <line x1="578" y1="86" x2="578" y2="216"/>
+    <line x1="708" y1="86" x2="708" y2="216"/>
+  </g>
+
+  <!-- Row 1: Draw (6.72 ms -> 291px, 3.04 ms -> 132px) -->
+  <text x="28" y="106" class="sans" font-size="13" font-weight="500" fill="#ededed">Draw</text>
+  <text x="28" y="121" class="mono" font-size="10.5" fill="#85858b">vs v0.1.4</text>
+  <rect x="188" y="92" width="291" height="12" rx="3" fill="#46464a"/>
+  <text x="488" y="102" class="mono" font-size="11" fill="#85858b">6.72 ms</text>
+  <rect x="188" y="109" width="132" height="12" rx="3" fill="#d49a6a"/>
+  <text x="329" y="119" class="mono" font-size="11" fill="#ededed">3.04 ms</text>
+  <text x="852" y="111" text-anchor="end" class="mono" font-size="11.5" fill="#4cc38a">2.2x faster</text>
+
+  <!-- Row 2: Clear (11.22 ms -> 486px, 2.44 ms -> 106px) -->
+  <text x="28" y="152" class="sans" font-size="13" font-weight="500" fill="#ededed">Clear</text>
+  <text x="28" y="167" class="mono" font-size="10.5" fill="#85858b">vs v0.1.6</text>
+  <rect x="188" y="138" width="486" height="12" rx="3" fill="#46464a"/>
+  <text x="683" y="148" class="mono" font-size="11" fill="#85858b">11.22 ms</text>
+  <rect x="188" y="155" width="106" height="12" rx="3" fill="#d49a6a"/>
+  <text x="303" y="165" class="mono" font-size="11" fill="#ededed">2.44 ms</text>
+  <text x="852" y="157" text-anchor="end" class="mono" font-size="11.5" fill="#4cc38a">4.6x faster</text>
+
+  <!-- Row 3: Blit (2.95 ms -> 128px, 1.61 ms -> 70px) -->
+  <text x="28" y="198" class="sans" font-size="13" font-weight="500" fill="#ededed">Blit</text>
+  <text x="28" y="213" class="mono" font-size="10.5" fill="#85858b">vs v0.1.6</text>
+  <rect x="188" y="184" width="128" height="12" rx="3" fill="#46464a"/>
+  <text x="325" y="194" class="mono" font-size="11" fill="#85858b">2.95 ms</text>
+  <rect x="188" y="201" width="70" height="12" rx="3" fill="#d49a6a"/>
+  <text x="267" y="211" class="mono" font-size="11" fill="#ededed">1.61 ms</text>
+  <text x="852" y="203" text-anchor="end" class="mono" font-size="11.5" fill="#4cc38a">1.8x faster</text>
+
+  <!-- X-axis labels -->
+  <g class="mono" font-size="10" fill="#85858b">
+    <text x="188" y="232" text-anchor="middle">0</text>
+    <text x="318" y="232" text-anchor="middle">3</text>
+    <text x="448" y="232" text-anchor="middle">6</text>
+    <text x="578" y="232" text-anchor="middle">9</text>
+    <text x="708" y="232" text-anchor="middle">12 ms</text>
+  </g>
+
+  <!-- Quiet bottom footnote -->
+  <text x="28" y="250" class="mono" font-size="10.5" fill="#85858b">Also measured on v0.3.0 + xe-live:  IRQ spin 742 to 46 us (16x)  ·  alloc misses 191,105 to 1,952 (98x)  ·  WindowServer idle ~21.9%</text>
+</svg>
