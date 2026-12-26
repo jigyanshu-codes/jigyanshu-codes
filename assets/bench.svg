@@ -67,5 +67,5 @@
   </g>
 
   <!-- Quiet bottom footnote -->
-  <text x="28" y="250" class="mono" font-size="10.5" fill="#85858b">Also measured on v0.3.0 + xe-live:  IRQ spin 742 to 46 us (16x)  ·  alloc misses 191,105 to 1,952 (98x)  ·  WindowServer idle ~21.9%</text>
+  <text x="28" y="250" class="mono" font-size="10.5" fill="#85858b">v0.3.0 + xe-live: IRQ spin 742 to 46 us (16x) · alloc misses 98x fewer · WindowServer ~21.9%</text>
 </svg>
